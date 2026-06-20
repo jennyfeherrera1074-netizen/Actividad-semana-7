@@ -1,0 +1,10 @@
+Ejemplo1:
+{
+    "tipo":"servicio público" 
+    "descripción":"fuga de gas" 
+}
+Ejemplo2:
+{
+    "tipo":"infraestructura" 
+    "descripción":"caída del puente kilómetro 5"
+}
